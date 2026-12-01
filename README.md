@@ -1,2 +1,2 @@
 # c-data-structures
-Description: Data Structures programs using C
+ Data Structures programs using C
